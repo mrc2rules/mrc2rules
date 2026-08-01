@@ -1,1 +1,1 @@
-![Rahbab's GitHub stats](https://github-readme-stats.vercel.app/api?username=mrc2rules&show_icons=true&theme=date_night)
+[![Rahbab's GitHub Stats](https://github-stats-extended.vercel.app/api?username=mrc2rules&rank_icon=github&show_icons=true&include_all_commits=true&theme=onedark)](https://github-stats-extended.vercel.app/api?username=mrc2rules&rank_icon=github&show_icons=true&include_all_commits=true&theme=onedark)
